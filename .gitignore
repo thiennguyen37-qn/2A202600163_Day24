@@ -1,0 +1,51 @@
+# Môi trường ảo
+.venv/
+venv/
+env/
+
+# Biến môi trường & API key
+.env
+.env.*
+
+# Cache tiến trình (có thể tái tạo bằng cách chạy lại script)
+phase_a/rag_progress.json
+phase_b/pairwise_progress.json
+phase_b/absolute_progress.json
+phase_b/human_progress.json
+
+# Log chạy
+phase_b/b1_run.log
+phase_b/b2_run.log
+phase_b/b3_run.log
+phase_c/c1_run.log
+phase_c/c2_run.log
+phase_c/c3_run.log
+phase_c/c4_run.log
+phase_c/c5_run.log
+phase_a/ragas_run.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Build
+dist/
+build/
+*.egg-info/

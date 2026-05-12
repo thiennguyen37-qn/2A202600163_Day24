@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\pip.exe\" install ragas langchain langchain-openai langchain-community langchain-nvidia-ai-endpoints openai faiss-cpu python-dotenv datasets pandas numpy matplotlib scikit-learn presidio-analyzer presidio-anonymizer)",
+      "PowerShell(ls \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\\")",
+      "PowerShell(& \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\python.exe\" -c \"import langchain_nvidia_ai_endpoints; print\\('OK'\\)\" 2>&1)",
+      "PowerShell(& \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\pip3.exe\" install langchain-nvidia-ai-endpoints langchain langchain-openai langchain-community faiss-cpu scikit-learn presidio-analyzer presidio-anonymizer 2>&1)",
+      "PowerShell(& \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\python.exe\" -c \"import langchain_nvidia_ai_endpoints; import ragas; import faiss; print\\('ALL OK - ragas', ragas.__version__\\)\")"
+    ]
+  }
+}

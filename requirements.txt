@@ -1,0 +1,17 @@
+ragas>=0.2.0
+langchain
+langchain-openai
+langchain-community
+openai
+presidio-analyzer
+presidio-anonymizer
+transformers
+torch
+scikit-learn
+pandas
+numpy
+matplotlib
+datasets
+python-dotenv
+requests
+pyyaml
