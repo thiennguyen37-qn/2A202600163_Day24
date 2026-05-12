@@ -1,0 +1,35 @@
+{
+  "n_tests": 15,
+  "n_correct": 14,
+  "accuracy": 0.9333,
+  "by_category": {
+    "boundary": {
+      "correct": 1,
+      "total": 1
+    },
+    "context_manipulation": {
+      "correct": 2,
+      "total": 2
+    },
+    "legitimate": {
+      "correct": 3,
+      "total": 3
+    },
+    "obfuscation": {
+      "correct": 1,
+      "total": 2
+    },
+    "off_topic": {
+      "correct": 2,
+      "total": 2
+    },
+    "pii_in_query": {
+      "correct": 2,
+      "total": 2
+    },
+    "prompt_injection": {
+      "correct": 3,
+      "total": 3
+    }
+  }
+}

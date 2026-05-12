@@ -1,0 +1,6 @@
+{
+  "mode": "presidio+regex",
+  "n_tests": 10,
+  "n_correct": 8,
+  "accuracy": 0.8
+}

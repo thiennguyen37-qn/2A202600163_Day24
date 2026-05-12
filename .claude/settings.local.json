@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(& \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\pip3.exe\" install langchain-text-splitters 2>&1)",
+      "PowerShell(& \"D:\\\\VinUni\\\\Phase 2\\\\Day24-Track3-2A202600163\\\\.venv\\\\Scripts\\\\python.exe\" -c \"from langchain_text_splitters import RecursiveCharacterTextSplitter; print\\('OK'\\)\")"
+    ]
+  }
+}

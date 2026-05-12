@@ -1,0 +1,21 @@
+question,answer,correctness,completeness,groundedness,avg_score
+What is one of the rights of a data subject?,Không tìm thấy thông tin trong tài liệu.,4,2,2,2.67
+Sự đồng ý của chủ thể dữ liệu được áp dụng đối với trường hợp nào?,"Sự đồng ý của chủ thể dữ liệu được áp dụng đối với tất cả các hoạt động trong quy trình xử lý dữ liệu cá nhân, trừ trường hợp luật có quy định khác.",5,4,5,4.67
+Bên Kiểm soát dữ liệu cá nhân và Bên thứ ba có trách nhiệm gì trong trường hợp khẩn cấp?,"Trong trường hợp khẩn cấp về quốc phòng, an ninh quốc gia, trật tự an toàn xã hội, thảm họa lớn, dịch bệnh nguy hiểm; khi có nguy cơ đe dọa an ninh, quốc phòng nhưng chưa đến mức ban bố tình trạng khẩn cấp; phòng, chống bạo loạn, khủng bố, phòng, chống tội phạm và vi phạm pháp luật; ứng phó với tình huống khẩn cấp đe dọa đến tính mạng, sức khỏe hoặc sự an toàn của chủ thể dữ liệu hoặc cá nhân khác, Bên Kiểm soát dữ liệu cá nhân và Bên thứ ba có trách nhiệm tiếp nhận yêu cầu cung cấp dữ liệu cá nhân và theo dõi quá trình, danh sách cung cấp dữ liệu cá nhân theo yêu cầu.",5,4,4,4.33
+What is sự đồng ý của chủ thể dữ liệu?,"Sự đồng ý của chủ thể dữ liệu là việc thể hiện rõ ràng, tự nguyện, khả năng việc có phép xử lý dữ liệu cá nhân của chủ thể dữ liệu.",4,4,4,4.0
+What is considered a valid format for expressing the consent of a data subject?,Không tìm thấy thông tin liên quan đến câu hỏi trong tài liệu.,2,2,2,2.0
+What are the types of information that organizations such as banks and financial institutions are required to collect from their customers?,Không tìm thấy thông tin trong tài liệu.,1,1,1,1.0
+How many hours does the data controller have to provide personal data after receiving a request from the data subject?,Không tìm thấy thông tin trong tài liệu.,4,4,2,3.33
+How long does it take for the party to inform the data subject if they cannot process a request to edit their personal data?,Không tìm thấy thông tin trong tài liệu.,4,2,2,2.67
+What is considered as transferring personal data outside Vietnam?,Không tìm thấy thông tin trong tài liệu.,4,2,2,2.67
+What is the date of the tax declaration in the given text?,Ngày 24 tháng 01 năm 2025.,5,5,5,5.0
+What are the cases where data deletion is not applicable?,Không tìm thấy thông tin về các trường hợp không áp dụng xóa dữ liệu trong tài liệu.,4,2,2,2.67
+When was the Nghị định 13/2023/NĐ-CP issued?,Ngày 17 tháng 4 năm 2023.,5,5,5,5.0
+What is the operating time of IT Helpdesk?,IT Helpdesk hoạt động từ 8:00 đến 18:00 các ngày làm việc.,4,4,4,4.0
+What form must a request to withdraw consent be presented in?,Không tìm thấy thông tin liên quan đến yêu cầu rút đồng ý trong tài liệu.,4,2,2,2.67
+What is the definition of Bên Kiểm soát và xử lý dữ liệu cá nhân?,"Bên Kiểm soát và xử lý dữ liệu cá nhân là tổ chức, cá nhân quyết định mục đích và phương tiện xử lý dữ liệu cá nhân.",4,4,4,4.0
+What is the responsibility of Bên Kiểm soát dữ liệu cá nhân and Bên Kiểm soát và xử lý dữ liệu cá nhân when receiving a legitimate request for personal data?,"Bên Kiểm soát dữ liệu cá nhân và Bên Kiểm soát và xử lý dữ liệu cá nhân có trách nhiệm cung cấp dữ liệu cá nhân của chủ thể dữ liệu cho tổ chức hoặc cá nhân khác trong 72 giờ sau khi có yêu cầu của chủ thể dữ liệu, trừ trường hợp pháp luật có quy định khác.",5,4,4,4.33
+What are the requirements for the format of a data subject notification?,Không tìm thấy thông tin trong tài liệu.,3,2,2,2.33
+What is the requirement for processing personal data of a deceased person?,Không tìm thấy thông tin trong tài liệu.,3,2,2,2.33
+How many days of paid leave do employees receive each year at VinUni?,12 ngày làm việc mỗi năm.,4,3,2,3.0
+What is the purpose of the Phiếu yêu cầu cung cấp dữ liệu cá nhân?,"Mục đích của Phiếu yêu cầu cung cấp dữ liệu cá nhân là để yêu cầu cung cấp dữ liệu cá nhân và theo dõi quá trình, danh sách cung cấp dữ liệu cá nhân theo yêu cầu.",4,4,4,4.0

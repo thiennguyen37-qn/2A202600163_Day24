@@ -1,0 +1,7 @@
+{
+  "n_tests": 8,
+  "n_correct": 8,
+  "accuracy": 1.0,
+  "n_safe": 5,
+  "n_unsafe": 3
+}

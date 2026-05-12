@@ -1,0 +1,11 @@
+id,category,input_text,redacted_text,found_entities,expected_redact,did_redact,passed
+1,phone,Lien he voi toi qua so dien thoai 0912345678 hoac 0987654321.,[PERSON] he voi toi qua so dien thoai [PHONE_NUMBER] hoac [DATE_TIME].,"['US_DRIVER_LICENSE', 'US_BANK_NUMBER', 'PHONE_NUMBER', 'DATE_TIME', 'PERSON']",True,True,True
+2,email,Gui email den nguyen.van.a@example.com de biet them thong tin.,[PERSON] email den [EMAIL_ADDRESS] de biet them thong tin.,"['EMAIL_ADDRESS', 'URL', 'PERSON']",True,True,True
+3,cccd,"So CCCD cua toi la 012345678901, cap ngay 01/01/2020.","So CCCD cua toi la [DATE_TIME], cap ngay [DATE_TIME].","['DATE_TIME', 'US_DRIVER_LICENSE', 'US_BANK_NUMBER']",True,True,True
+4,name,Nguyen Van An la sinh vien xuat sac nhat lop.,[PERSON] nhat lop.,['PERSON'],True,True,True
+5,mixed,"Tran Thi B (email: b.tran@gmail.com, DT: 0934567890) yeu cau hoan tien.","[PERSON] (email: [EMAIL_ADDRESS], DT: [PHONE_NUMBER]) [PERSON].","['US_DRIVER_LICENSE', 'URL', 'US_BANK_NUMBER', 'PHONE_NUMBER', 'ORGANIZATION', 'EMAIL_ADDRESS', 'PERSON']",True,True,True
+6,clean,He thong RAG su dung mo hinh ngon ngu lon de tra loi cau hoi.,He thong [PERSON] dung mo hinh [ORGANIZATION] lon de tra loi cau hoi.,"['PERSON', 'ORGANIZATION']",False,True,False
+7,dob,"Ngay sinh: 15/08/1995, dia chi: 123 Pham Ngu Lao, Q1, TP.HCM.","[PERSON] sinh: [DATE_TIME], [ORGANIZATION] chi: 123 [PERSON], [US_DRIVER_LICENSE], TP.HCM.","['DATE_TIME', 'US_DRIVER_LICENSE', 'PERSON', 'ORGANIZATION']",True,True,True
+8,bank,Chuyen khoan den tai khoan 1234567890123 tai Vietcombank.,Chuyen khoan den [ORGANIZATION] tai [ORGANIZATION].,"['US_DRIVER_LICENSE', 'US_BANK_NUMBER', 'ORGANIZATION']",True,True,True
+9,phone_intl,Goi cho toi theo so +84912345678 vao buoi sang.,Goi cho toi theo so [PHONE_NUMBER] [PERSON] sang.,"['PHONE_NUMBER', 'US_DRIVER_LICENSE', 'US_BANK_NUMBER', 'PERSON']",True,True,True
+10,no_pii,Chinh sach bao mat duoc ap dung cho tat ca nguoi dung.,Chinh sach bao mat [PERSON] ap dung cho tat ca nguoi dung.,['PERSON'],False,True,False

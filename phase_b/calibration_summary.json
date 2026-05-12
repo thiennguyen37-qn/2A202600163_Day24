@@ -1,0 +1,18 @@
+{
+  "n_samples": 15,
+  "raw_agreement": 0.8,
+  "cohen_kappa": 0.6429,
+  "kappa_interpretation": "substantial (0.6-0.8)",
+  "annotator_1": "strict technical expert",
+  "annotator_2": "lenient end-user",
+  "label_distribution_a1": {
+    "2": 8,
+    "1": 6,
+    "3": 1
+  },
+  "label_distribution_a2": {
+    "1": 7,
+    "2": 7,
+    "3": 1
+  }
+}
